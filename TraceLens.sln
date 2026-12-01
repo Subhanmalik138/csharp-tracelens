@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TraceLens.Core", "src\Trace
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TraceLens.Server", "src\TraceLens.Server\TraceLens.Server.csproj", "{FB33EE77-C8C0-4C42-A39A-592CD176FCB6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TraceLens.Cli", "src\TraceLens.Cli\TraceLens.Cli.csproj", "{C433AA87-6EC3-4A63-8C9B-AACD19B7DAF7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,5 +23,9 @@ Global
 		{FB33EE77-C8C0-4C42-A39A-592CD176FCB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FB33EE77-C8C0-4C42-A39A-592CD176FCB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FB33EE77-C8C0-4C42-A39A-592CD176FCB6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C433AA87-6EC3-4A63-8C9B-AACD19B7DAF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C433AA87-6EC3-4A63-8C9B-AACD19B7DAF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C433AA87-6EC3-4A63-8C9B-AACD19B7DAF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C433AA87-6EC3-4A63-8C9B-AACD19B7DAF7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

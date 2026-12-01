@@ -180,8 +180,8 @@ public static class TraceApi
 
         if (!el.TryGetProperty("durationMs", out var durEl)
             || durEl.ValueKind != JsonValueKind.Number
-            || !durEl.TryGetInt64(out var durationMs))
-            return (null, "Missing or invalid 'durationMs' (integer milliseconds).");
+            || !durEl.TryGetDouble(out var durationMs))
+            return (null, "Missing or invalid 'durationMs' (number of milliseconds).");
 
         var status = SpanStatus.Unset;
         var statusRaw = GetString("status");
