@@ -1,0 +1,23 @@
+## .NET build outputs
+bin/
+obj/
+out/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+## Rider / Visual Studio
+.vs/
+.idea/
+*.user
+*.suo
+
+## OS
+.DS_Store
+Thumbs.db
+
+## TraceLens runtime data (created by `serve` / local ingest)
+tracelens-data/
+*.jsonl.bak
